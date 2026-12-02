@@ -16,3 +16,13 @@
 {"B": 7, "M": 44, "leaf": 2, "solver": "cplex", "leaves": 489, "tally": {"infeasible": 489}, "tlim": 900.0}
 {"B": 7, "M": 43, "leaf": 2, "solver": "cplex", "leaves": 109, "tally": {"infeasible": 109}, "tlim": 900.0}
 {"B": 7, "M": 42, "leaf": 2, "solver": "cplex", "leaves": 24, "tally": {"infeasible": 24}, "tlim": 300.0}
+{"B": 8, "M": 75, "leaf": 2, "solver": "gurobi", "leaves": 41, "tally": {"infeasible": 41}, "tlim": 600.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "gurobi", "leaves": 255, "tally": {"infeasible": 128}, "tlim": 1200.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "gurobi", "leaves": 255, "tally": {"infeasible": 126, "timeout": 1}, "tlim": 1200.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "gurobi", "leaves": 255, "tally": {"infeasible": 1}, "tlim": 7200.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "cplex", "leaves": 255, "tally": {"infeasible": 1}, "tlim": 7200.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "cplex", "leaves": 255, "tally": {"infeasible": 10}, "tlim": 7200.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "cplex", "leaves": 255, "tally": {"infeasible": 3}, "tlim": 6600.0}
+{"B": 8, "M": 84, "leaf": 2, "solver": "cplex", "leaves": 1, "tally": {"feasible": 1}, "tlim": 1500.0}
+{"B": 8, "M": 76, "leaf": 2, "solver": "cplex", "leaves": 255, "tally": {"infeasible": 1}, "tlim": 7000.0}
+{"B": 8, "M": 84, "leaf": 2, "solver": "cplex", "leaves": 1, "tally": {"feasible": 1}, "tlim": 1500.0}

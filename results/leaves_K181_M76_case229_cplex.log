@@ -1,0 +1,3 @@
+K(1,8,1) M=76: 255 leaves at level 2, solver cplex
+  229: (6, 6, 7, 6, 6, 6, 6, 7, 7, 6, 6, 7) -> infeasible (684.6s)
+done: {'infeasible': 1} (685s)

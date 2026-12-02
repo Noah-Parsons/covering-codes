@@ -1,0 +1,4 @@
+K(1,8,1) M=84: 1 leaves at level 2, solver cplex
+  0: (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7) -> feasible (3.5s)
+  CODE FOUND -> /home/claude/covering-codes/results/codes/K_1_8_1_M84_leaves.txt
+done: {'feasible': 1} (4s)

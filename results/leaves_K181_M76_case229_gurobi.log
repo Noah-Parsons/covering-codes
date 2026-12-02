@@ -1,0 +1,3 @@
+K(1,8,1) M=76: 255 leaves at level 2, solver gurobi
+  229: (6, 6, 7, 6, 6, 6, 6, 7, 7, 6, 6, 7) -> infeasible (3348.4s)
+done: {'infeasible': 1} (3348s)
