@@ -7,17 +7,18 @@ codewords in F_3^t x F_2^b such that every word is within Hamming distance R of 
 
 ## Results
 
-The three new lower bounds are written up together in **`paper/newbounds.tex`** (PDF alongside).
+The four new lower bounds are written up together in **`paper/newbounds.tex`** (PDF alongside).
 
 | Entry | Kéri's table | This repository | Write-up |
 |---|---|---|---|
 | K(2,5,1) | 32–36 | **K(2,5,1) >= 34** | `paper/k251.tex` |
 | K(2,6,1) | 57–64 | **K(2,6,1) >= 59** | `paper/newbounds.tex` |
 | K(1,7,1) | 42–48 | **K(1,7,1) >= 45** | `paper/k171_45.tex` (earlier version, >= 44: `paper/k171.tex`) |
+| K(1,8,1) | 76–84 | **K(1,8,1) >= 77** | `paper/newbounds.tex` |
 | K(1,7,1) | — | any code with at most 47 words has trivial automorphism group | `paper/note.tex` |
 | rainbow domination | — | gamma_r3(Q_n) = K(1,n,1) and gamma_r2(Q_n) = gamma(Q_{n+1}), with a table of values | `paper/rainbow.tex` |
 
-The three lower bounds were found with a codeword-distribution method in the style of Östergård
+The four lower bounds were found with a codeword-distribution method in the style of Östergård
 and Blass (IEEE Trans. Inform. Theory 47, 2001): split the space into cells, use a counting
 inequality to list the possible numbers of codewords per cell, and show every remaining case
 infeasible by integer programming. Each bound is supported by:
@@ -30,6 +31,11 @@ infeasible by integer programming. Each bound is supported by:
 - a model check: a real covering code is accepted by the per-case model, the same code with one
   word removed is rejected;
 - controls on known values (K(2,3,1) = 12, K(2,4,1) = 20, K(1,5,1) = 16, K(1,6,1) = 24).
+
+For K(1,8,1) the model check is a positive control: the cell distribution of an 84-word
+covering code (7 words per level-2 cell) is solved as feasible by the same model
+(`src/solve_one_leaf.py`), and the returned code passes the checker. The 255 cases at 76 words
+are checked against a separate enumeration written in C (`src/verify_k181.py`).
 
 For K(2,6,1) the case list comes from a fast enumerator that agrees with the brute-force one on
 seven smaller instances; a full brute-force enumeration at that size is too slow.
@@ -78,6 +84,12 @@ python src/verify_t2_distributions.py 5 33             # distribution step from 
 python src/leaves_t1.py 7 44 --leaf 2 --solver gurobi
 python src/leaves_t1.py 7 44 --leaf 2 --solver cplex
 python src/verify_t1_leaves.py 7 44
+
+# K(1,8,1) >= 77
+python src/leaves_t1.py 8 76 --leaf 2 --solver gurobi --tlim 1200
+python src/leaves_t1.py 8 76 --leaf 2 --solver cplex --tlim 7200
+python src/solve_one_leaf.py 8 84 cplex 1500 7,7,7,7,7,7,7,7,7,7,7,7   # positive control
+python src/verify_k181.py 76                           # case list from the definition (needs gcc)
 ```
 
 Code files contain one codeword per line, ternary digits first, then binary digits; lines
